@@ -17,7 +17,7 @@ You'll fill in the "What it does" column in Part 1.
 |---|---|
 | `index.html` |Serves as a connection between the actual page outline and the CSS and JavaScript files |
 | `styles.css` | Allows for stylistic changes to the page such as the colors used and the layout|
-| `app.js` | |
+| `app.js` |Transfers the data from data.js to the page, filling in the dropdown and filtering by the dropdown selections |
 | `data.js` | Stores the referenced data for Chicago places including the name of the place, neighborhood its located in, category of activity, costs for participating in the activity, and a description|
 | `README.md` | This file! Your mission instructions |
 | `AGENTS.md` | Instructions for Codex on how to work with you |

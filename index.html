@@ -18,11 +18,15 @@
   </header>
 
   <main>
-    <!-- A dropdown menu. app.js fills in the categories. -->
+    <!-- app.js fills in the category and neighborhood dropdowns. -->
     <div class="controls">
       <label for="category-filter">Show me:</label>
       <select id="category-filter">
         <option value="All">All</option>
+      </select>
+      <label for="neighborhood-filter">Neighborhood:</label>
+      <select id="neighborhood-filter">
+        <option value="">All neighborhoods</option>
       </select>
       <p id="result-count" class="result-count"></p>
     </div>
